@@ -1,0 +1,16 @@
+ul {
+  list-style-type: none;
+  display: flex;
+  justify-content: space-around;
+  background-color: gray;
+  padding: 12px;
+}
+a {
+  text-decoration: none;
+}
+
+
+.box{
+  padding: 12px;
+  
+}
